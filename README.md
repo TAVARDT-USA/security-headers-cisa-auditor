@@ -30,15 +30,15 @@ CISA Binding Operational Directive 18-01 (strict HTTPS/HSTS max-age >= 1 year), 
 ## 2. Quick Start (Zero-Dependency CLI)
 
 ```bash
-python scanner.py https://ag.tavardt.com/
-python scanner.py https://ag.tavardt.com/ --markdown --strict
+python scanner.py https://your-site.com
+python scanner.py https://your-site.com --markdown --strict
 ```
 
 ```text
 ==============================================================
   TAVARDT: HTTP Security & CISA BOD 18-01 & NIST Auditor
 ==============================================================
-  Target: https://ag.tavardt.com/
+  Target: https://your-site.com
   Score:  [####################] 100/100 (Grade A+)
   Status: COMPLIANT (>= 80)
 ==============================================================
@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: TAVARDT-USA/security-headers-cisa-auditor@v1
         with:
-          target: https://ag.tavardt.com/
+          target: https://your-site.com
           strict: "true"
           format: "markdown"
 ```
@@ -100,7 +100,7 @@ Enable `strict: "true"` in the GitHub Action or pass `--strict` to `scanner.py` 
 ## Useful Links
 
 * **Free Web Analyzer:** https://tools.tavardt.com/security-headers-check/
-* **Corporate Portal:** https://ag.tavardt.com/
+* **Corporate Portal:** https://your-site.com
 * **Technical Contact:** https://ag.tavardt.com/contact/
 
 ***
