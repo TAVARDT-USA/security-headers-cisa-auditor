@@ -1,5 +1,5 @@
-name: "TAVARDT: HTTP Security & CISA BOD 18-01 & NIST Auditor"
-description: "Audits HTTP security headers against CISA BOD 18-01 and NIST baselines."
+name: "TAVARDT: US Federal & Enterprise HTTP Security Auditor (CISA BOD 18-01)"
+description: "Validates HTTPS/HSTS (CISA BOD 18-01), CSP, and server banner minimization for US web applications."
 author: "TAVARDT"
 branding:
   icon: "shield"

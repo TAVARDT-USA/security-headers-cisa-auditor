@@ -47,7 +47,7 @@ class TestSecurityScanner(unittest.TestCase):
         self.assertEqual(report["grade"], "F")
         self.assertFalse(report["compliant"])
         md = scanner.format_markdown(report)
-        self.assertIn("NEEDS WORK", md)
+        self.assertIn(scanner.STR["fail"], md)
 
     def test_cli_help_exits_zero(self):
         cli_path = Path(__file__).resolve().parent.parent / "scanner.py"
