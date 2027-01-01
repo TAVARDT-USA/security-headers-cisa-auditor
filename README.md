@@ -109,4 +109,4 @@ Enable `strict: "true"` in the GitHub Action or pass `--strict` to `scanner.py` 
 
 Distributed under the MIT License. See [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
